@@ -1,6 +1,5 @@
 ## HTML and CSS
 
-
 ### Course cirriculum :
 
 - Introduction to HTML & CSS
@@ -10,3 +9,5 @@
 - Position & Grid
 - Flexbox
 - Media Queries
+
+![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/HtmlCheatSheet.jpg)
