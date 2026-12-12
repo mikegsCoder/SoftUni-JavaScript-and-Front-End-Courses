@@ -11,3 +11,5 @@
 - Media Queries
 
 ![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/HtmlCheatSheet.jpg)
+
+![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/CssCentering.jpg)
