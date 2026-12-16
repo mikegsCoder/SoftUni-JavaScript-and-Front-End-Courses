@@ -1,6 +1,5 @@
 ## JS Applications
 
-
 ### Course cirriculum :
 
 - HTTP and REST Services
@@ -11,3 +10,5 @@
 - Client Side Rendering
 - Routing
 - Modular Applications
+
+![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/JS.jpg)
