@@ -11,4 +11,4 @@
 - Routing
 - Modular Applications
 
-![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/JS.jpg)
+![JS](https://mikegscoder.github.io/img/Common/JS.jpg)

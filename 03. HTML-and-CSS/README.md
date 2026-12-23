@@ -10,6 +10,6 @@
 - Flexbox
 - Media Queries
 
-![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/HtmlCheatSheet.jpg)
+![HtmlCheatSheet](https://mikegscoder.github.io/img/Common/HtmlCheatSheet.jpg)
 
-![WeatherApp-ReactErrorBoundary](https://mikegscoder.github.io/img/Common/CssCentering.jpg)
+![CssCentering](https://mikegscoder.github.io/img/Common/CssCentering.jpg)

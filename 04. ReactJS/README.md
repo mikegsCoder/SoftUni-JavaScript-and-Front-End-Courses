@@ -10,3 +10,5 @@
 - Routing
 - React Hooks
 - Advanced Techniques
+
+![HTMLvsJSX](https://mikegscoder.github.io/img/Common/HTMLvsJSX.jpg)
